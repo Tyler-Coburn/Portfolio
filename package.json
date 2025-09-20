@@ -1,11 +1,11 @@
 {
-  "name": "daedalos",
-  "version": "2.0.0",
-  "description": "Desktop environment in the browser",
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Tyler Coburn's Interactive Portfolio - A unique desktop experience",
   "author": {
-    "name": "Dustin Brett",
-    "email": "dustinbrett@gmail.com",
-    "url": "https://dustinbrett.com"
+    "name": "Tyler Coburn",
+    "email": "tyler.coburn@example.com",
+    "url": "https://tyler-coburn.github.io/Portfolio"
   },
   "license": "MIT",
   "browserslist": [

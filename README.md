@@ -1,12 +1,34 @@
-## 🌌 **daedalOS** 🌌
+## 🌟 **Tyler Coburn's Interactive Portfolio** 🌟
 
-## _Desktop environment in the browser_
+## _A unique desktop environment experience in the browser_
 
-![Screenshot](https://raw.githubusercontent.com/DustinBrett/daedalOS/refs/heads/main/public/screenshot.png?raw=true)
+![Portfolio Screenshot](https://github.com/user-attachments/assets/65aa3b4f-95fa-4792-81a8-f699d56c4390)
 
-### Feature Overview
+### Welcome to My Digital Workspace
 
-[![Feature Overview](https://img.youtube.com/vi/djCqHH0SCmA/mqdefault.jpg)](http://www.youtube.com/watch?v=djCqHH0SCmA)
+This isn't your typical portfolio website. It's a fully functional desktop environment that showcases my technical skills through an immersive, interactive experience. Built with modern web technologies, this portfolio demonstrates my expertise in React, TypeScript, and innovative web development.
+
+### What Makes This Special
+
+- **Full Desktop Simulation**: Complete with file system, applications, and desktop metaphors
+- **Interactive Experience**: Navigate through my projects and documents as you would on a real computer
+- **Technical Showcase**: The portfolio itself demonstrates advanced web development skills
+- **Unique Presentation**: Stand out from traditional portfolio formats
+
+### How to Explore
+
+1. **Desktop Icons**: Click to open my resume, projects, and contact information
+2. **File Explorer**: Browse through folders containing detailed project information
+3. **Applications**: Use the text editor, browser, and other tools to view content
+4. **Start Menu**: Access the full suite of available applications
+
+### Built With
+
+- **Next.js 15** - React framework for production
+- **TypeScript** - Type-safe development
+- **Styled Components** - Dynamic CSS-in-JS styling
+- **IndexedDB** - Client-side file system simulation
+- **Modern Web APIs** - For desktop-like functionality
 
 # System 🧠
 

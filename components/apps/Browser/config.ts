@@ -22,13 +22,18 @@ export const DINO_GAME = {
 export const bookmarks: Bookmark[] = [
   {
     icon: FAVICON_BASE_PATH,
-    name: "daedalOS",
-    url: "https://dustinbrett.com/",
+    name: "Tyler Coburn Portfolio",
+    url: "https://tyler-coburn.github.io/Portfolio",
   },
   {
-    icon: "/System/Icons/Favicons/dir.webp",
-    name: "Index of /",
-    url: "http://localhost/",
+    icon: "/System/Icons/Favicons/github.webp",
+    name: "GitHub Profile",
+    url: "https://github.com/Tyler-Coburn",
+  },
+  {
+    icon: "/System/Icons/Favicons/linkedin.webp",
+    name: "LinkedIn Profile",
+    url: "https://linkedin.com/in/tyler-coburn",
   },
   DINO_GAME,
   {
@@ -37,28 +42,28 @@ export const bookmarks: Bookmark[] = [
     url: "https://www.google.com/webhp?igu=1",
   },
   {
-    icon: "/System/Icons/Favicons/wikipedia.webp",
-    name: "Wikipedia",
-    url: "https://www.wikipedia.org/",
+    icon: "/System/Icons/Favicons/stackoverflow.webp",
+    name: "Stack Overflow",
+    url: "https://stackoverflow.com/",
   },
   {
-    icon: "/System/Icons/Favicons/archive.webp",
-    name: "Internet Archive",
-    url: "https://archive.org/",
+    icon: "/System/Icons/Favicons/mdn.webp",
+    name: "MDN Web Docs",
+    url: "https://developer.mozilla.org/",
   },
   {
-    icon: "/System/Icons/webamp.webp",
-    name: "Winamp Skin Museum",
-    url: "https://skins.webamp.org/",
+    icon: "/System/Icons/Favicons/react.webp",
+    name: "React Documentation",
+    url: "https://react.dev/",
   },
   {
-    icon: "/System/Icons/Favicons/aos.webp",
-    name: "AaronOS",
-    url: "https://aaronos.dev/",
+    icon: "/System/Icons/Favicons/nextjs.webp",
+    name: "Next.js Documentation",
+    url: "https://nextjs.org/docs",
   },
 ];
 
-export const HOME_PAGE = "https://www.google.com/webhp?igu=1";
+export const HOME_PAGE = "https://tyler-coburn.github.io/Portfolio";
 
 export const NOT_FOUND =
   '<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"><html><head><title>404 Not Found</title><style>h1{display:inline;}</style></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>';
